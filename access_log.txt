@@ -1,0 +1,23 @@
+2025-12-01 10:20:42.026093 - Ingested PDF: test.pdf
+2025-12-01 10:23:32.961986 - Ingested PDF: CoastGuardAct_19781.pdf
+2025-12-02 12:35:56.257356 - Ingested PDF: test.pdf
+2025-12-02 12:40:01.834755 - Ingested PDF: CoastGuardAct_19781.pdf
+2025-12-02 13:10:40.630725 - Ingested PDF: CoastGuardAct_19781.pdf
+2025-12-02 15:18:31.608152 - Ingested PDF: CoastGuardAct_19781.pdf
+2025-12-02 15:22:26.195406 - Ingested PDF: CoastGuardAct_19781.pdf
+2025-12-02 15:33:06.506651 - Ingested PDF: CoastGuardAct_19781.pdf
+2025-12-02 15:44:04.798812 - Ingested PDF: CoastGuardAct_19781.pdf
+2025-12-02 15:50:42.594705 - Ingested PDF: CoastGuardAct_19781.pdf
+2025-12-02 16:02:58.940705 - Ingested PDF: test.pdf
+2025-12-03 08:27:01.401121 - Ingested PDF: test.pdf
+2025-12-03 09:09:16.794882 - Ingested PDF: Zenith HDTV Case Study.pdf
+2025-12-03 10:22:31.011850 - Ingested PDF: CoastGuardConditionofServiceRules_1986.pdf
+2025-12-03 12:34:36.171428 - Ingested PDF: CoastGuardConditionofServiceRules_1986.pdf
+2025-12-03 12:47:31.395554 - Ingested PDF: CoastGuardConditionofServiceRules_1986.pdf
+2025-12-03 12:48:12.820495 - Ingested PDF: CoastGuardConditionofServiceRules_1986.pdf
+2025-12-03 12:48:18.241850 - Ingested PDF: CoastGuardConditionofServiceRules_1986.pdf
+2025-12-03 12:58:35.234186 - Ingested PDF: CoastGuardConditionofServiceRules_1986.pdf
+2025-12-03 13:07:54.371551 - Ingested PDF: CoastGuardConditionofServiceRules_1986.pdf
+2025-12-03 13:08:44.646184 - Ingested PDF: CoastGuardAct_19781.pdf
+2025-12-03 13:14:44.292456 - Ingested PDF: CoastGuardConditionofServiceRules_1986.pdf
+2025-12-03 13:24:38.068884 - Ingested PDF: CoastGuardConditionofServiceRules_1986.pdf
